@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/syamkumarakula26/java--leetcode/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/syamkumarakula26/java--leetcode/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/syamkumarakula26/java--leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0217-contains-duplicate](https://github.com/syamkumarakula26/java--leetcode/tree/master/0217-contains-duplicate) |
 | [1480-running-sum-of-1d-array](https://github.com/syamkumarakula26/java--leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/syamkumarakula26/java--leetcode/tree/master/1672-richest-customer-wealth) |
 ## Two Pointers
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/syamkumarakula26/java--leetcode/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/syamkumarakula26/java--leetcode/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/syamkumarakula26/java--leetcode/tree/master/0217-contains-duplicate) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -38,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/syamkumarakula26/java--leetcode/tree/master/0011-container-with-most-water) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/syamkumarakula26/java--leetcode/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
