@@ -1,0 +1,15 @@
+class Solution {
+    public int[] productExceptSelf(int[] nums) {
+      int[] answer=new int[nums.length];
+      int pro=1;
+      int rpro=1;
+      for(int i=0;i<nums.length;i++){
+        answer[i]=pro;
+        pro*=nums[i];
+      }
+      for(int i=nums.length-1;i>=0;i--){
+        answer[i]*=rpro;
+        rpro*=nums[i];
+      }return answer;
+    }
+}
