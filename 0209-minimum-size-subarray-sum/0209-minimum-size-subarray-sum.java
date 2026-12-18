@@ -10,8 +10,6 @@ class Solution {
         }
       }if(minl==Integer.MAX_VALUE){
         return 0;
-      }else{
-        return minl;
-      }
+      }return minl;
     }
 }
