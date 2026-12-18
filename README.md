@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/syamkumarakula26/java--leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/syamkumarakula26/java--leetcode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/syamkumarakula26/java--leetcode/tree/master/0283-move-zeroes) |
+| [0643-maximum-average-subarray-i](https://github.com/syamkumarakula26/java--leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [1480-running-sum-of-1d-array](https://github.com/syamkumarakula26/java--leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/syamkumarakula26/java--leetcode/tree/master/1672-richest-customer-wealth) |
 ## Two Pointers
@@ -60,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/syamkumarakula26/java--leetcode/tree/master/0049-group-anagrams) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/syamkumarakula26/java--leetcode/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
